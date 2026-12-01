@@ -6,7 +6,7 @@
 /*   By: helabiad <helabiad@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/28 14:48:29 by helabiad          #+#    #+#             */
-/*   Updated: 2026/12/01 13:45:47 by helabiad         ###   ########.fr       */
+/*   Updated: 2026/12/01 14:52:33 by helabiad         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -23,16 +23,6 @@ static void	free_words(char **words)
 		(words)++;
 	}
 	free(start);
-}
-
-static char	**split_arguments(int argc, char **argv, int *word_count)
-{
-	char	**words;
-
-	words = split(argc, argv, ' ', word_count);
-	if (words == NULL)
-		return (NULL);
-	return (words);
 }
 
 static int	*convert_words_to_int(char **words, int words_nb)

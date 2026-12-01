@@ -6,7 +6,7 @@
 /*   By: helabiad <helabiad@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/27 17:24:30 by helabiad          #+#    #+#             */
-/*   Updated: 2026/11/30 14:24:38 by helabiad         ###   ########.fr       */
+/*   Updated: 2026/12/01 14:55:03 by helabiad         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -17,7 +17,7 @@
 # include <unistd.h>
 # include <stdlib.h>
 
-char	**split(int argc, char **argv, char c, int *words_counter);
+char	**split_arguments(int argc, char **argv, int *word_count);
 
 int		ft_atoi(const char *nptr, int *error);
 int		*parse_input(int argc, char **argv, int *words_nb);
