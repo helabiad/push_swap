@@ -6,7 +6,7 @@
 /*   By: helabiad <helabiad@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/27 17:24:30 by helabiad          #+#    #+#             */
-/*   Updated: 2026/12/03 10:40:54 by helabiad         ###   ########.fr       */
+/*   Updated: 2026/12/03 14:46:39 by helabiad         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -31,5 +31,10 @@ t_stack	*ft_stack_a(int *arr, int numberof_elements);
 void	ft_swap_one_stack(t_stack *stack_a);
 void	ft_swap_two_stack(t_stack *stack_a, t_stack *stack_b);
 void	ft_push_to_stack(t_stack **stack_a, t_stack **stack_b);
+t_stack	*ft_beforelastnode(t_stack *stack_a);
+void	ft_rev_rotate_stack(t_stack **stack_a);
+void	ft_rev_rotate_two_stack(t_stack **stack_a, t_stack **stack_b);
+void	ft_rotate_stack(t_stack **stack_a);
+void	ft_rotate_two_stack(t_stack **stack_a, t_stack **stack_b);
 
 #endif
