@@ -6,7 +6,7 @@
 /*   By: helabiad <helabiad@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/28 10:02:26 by helabiad          #+#    #+#             */
-/*   Updated: 2026/12/03 12:06:45 by helabiad         ###   ########.fr       */
+/*   Updated: 2026/12/03 15:39:08 by helabiad         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -64,8 +64,7 @@ void	ft_tester(int argc, char **argv)
 		return ;
 	}
 	tmp = stack_a;
-	ft_swap_two_stack(stack_a, stack_b);
-	ft_push_to_stack(&stack_b, &stack_a);
+	ft_rev_rotate_two_stack(&stack_a, &stack_b);
 	print_stacks(stack_a, stack_b);
 	free(tmp);
 }
