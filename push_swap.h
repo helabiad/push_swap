@@ -1,17 +1,17 @@
 /* ************************************************************************** */
 /*                                                                            */
 /*                                                        :::      ::::::::   */
-/*   stack_utils.h                                      :+:      :+:    :+:   */
+/*   push_swap.h                                        :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
 /*   By: helabiad <helabiad@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/08 10:19:53 by helabiad          #+#    #+#             */
-/*   Updated: 2026/12/08 15:04:42 by helabiad         ###   ########.fr       */
+/*   Updated: 2026/12/08 17:34:40 by helabiad         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#ifndef STACK_UTILS_H
-# define STACK_UTILS_H
+#ifndef PUSH_SWAP_H
+# define PUSH_SWAP_H
 
 # include <stdio.h>
 # include <unistd.h>
@@ -29,6 +29,21 @@ typedef struct s_stack_info
 	float	disorder;
 	int		word_count;
 }	t_stack_info;
+
+typedef struct s_ops
+{
+	int	sa;
+	int	sb;
+	int	ss;
+	int	pa;
+	int	pb;
+	int	ra;
+	int	rb;
+	int	rr;
+	int	rra;
+	int	rrb;
+	int	rrr;
+}	t_ops;
 
 t_stack	*get_stack(int argc, char **argv, t_stack_info *info);
 
