@@ -19,7 +19,8 @@ SRC = parsing/count_numeric_arg.c \
 	stack_operations/rra.c \
 	stack_operations/rrb.c \
 	stack_operations/rrr.c \
-	stack_creation/creat_stack.c
+	stack_creation/creat_stack.c \
+	push_swap.c
 
 OBJ = $(SRC:.c=.o)
 
@@ -29,7 +30,7 @@ all: $(NAME)
 	$(CC) $(CFLAGS) -c $< -o $@
 
 $(NAME): $(OBJ)
-	$(CC) $(CFLAGS) -o $(NAME) $(OBJS)
+	$(CC) $(CFLAGS) $(OBJ) -o $(NAME)
 
 clean:
 	rm -f $(OBJ)
