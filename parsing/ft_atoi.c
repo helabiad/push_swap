@@ -6,11 +6,11 @@
 /*   By: helabiad <helabiad@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/27 17:23:25 by helabiad          #+#    #+#             */
-/*   Updated: 2026/12/08 10:59:23 by helabiad         ###   ########.fr       */
+/*   Updated: 2026/12/08 18:16:18 by helabiad         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include "../stack_utils.h"
+#include "parsing.h"
 
 int	ft_atoi(const char *nptr, int *error)
 {

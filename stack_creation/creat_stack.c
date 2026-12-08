@@ -6,11 +6,11 @@
 /*   By: helabiad <helabiad@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/01 18:38:44 by helabiad          #+#    #+#             */
-/*   Updated: 2026/12/08 14:56:34 by helabiad         ###   ########.fr       */
+/*   Updated: 2026/12/08 18:12:10 by helabiad         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include "../stack_utils.h"
+#include "../push_swap.h"
 
 static t_stack	*creat_stack(int *arr, int numberof_elements)
 {

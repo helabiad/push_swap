@@ -6,14 +6,14 @@
 /*   By: helabiad <helabiad@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/08 11:26:03 by helabiad          #+#    #+#             */
-/*   Updated: 2026/12/08 12:15:54 by helabiad         ###   ########.fr       */
+/*   Updated: 2026/12/08 18:11:56 by helabiad         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #ifndef OPERATIONS_H
 # define OPERATIONS_H
 
-# include "../stack_utils.h"
+# include "../push_swap.h"
 
 void	ft_swap(t_stack *stack);
 void	ft_push(t_stack **dest, t_stack **src);

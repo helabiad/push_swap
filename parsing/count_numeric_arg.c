@@ -6,11 +6,11 @@
 /*   By: helabiad <helabiad@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/04 10:52:54 by helabiad          #+#    #+#             */
-/*   Updated: 2026/12/08 10:58:52 by helabiad         ###   ########.fr       */
+/*   Updated: 2026/12/08 18:16:10 by helabiad         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include "../stack_utils.h"
+#include "parsing.h"
 
 static int	is_valid_numeric_arg(char **argv, char *ptr, char c, int *counter)
 {

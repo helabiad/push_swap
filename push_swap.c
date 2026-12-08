@@ -6,11 +6,11 @@
 /*   By: helabiad <helabiad@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/28 10:02:26 by helabiad          #+#    #+#             */
-/*   Updated: 2026/12/08 17:20:10 by helabiad         ###   ########.fr       */
+/*   Updated: 2026/12/08 18:11:28 by helabiad         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include "stack_utils.h"
+#include "push_swap.h"
 
 void	print_result(t_stack *stack_a, t_stack *stack_b)
 {

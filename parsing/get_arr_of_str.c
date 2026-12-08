@@ -6,11 +6,11 @@
 /*   By: helabiad <helabiad@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/28 23:51:07 by helabiad          #+#    #+#             */
-/*   Updated: 2026/12/08 10:59:15 by helabiad         ###   ########.fr       */
+/*   Updated: 2026/12/08 18:16:26 by helabiad         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include "../stack_utils.h"
+#include "parsing.h"
 
 static void	free_split(char **words, int index)
 {

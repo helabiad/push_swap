@@ -26,7 +26,7 @@ OBJ = $(SRC:.c=.o)
 
 all: $(NAME)
 
-%.o: %.c stack_utils.h
+%.o: %.c push_swap.h
 	$(CC) $(CFLAGS) -c $< -o $@
 
 $(NAME): $(OBJ)
