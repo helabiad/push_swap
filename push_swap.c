@@ -6,7 +6,7 @@
 /*   By: helabiad <helabiad@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/28 10:02:26 by helabiad          #+#    #+#             */
-/*   Updated: 2026/12/08 18:11:28 by helabiad         ###   ########.fr       */
+/*   Updated: 2026/12/08 18:27:02 by helabiad         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -43,13 +43,13 @@ void	print_stacks(t_stack *stack_a, t_stack *stack_b)
 
 void	ft_tester(int argc, char **argv)
 {
-	t_stack	*stack_a;
-	t_stack_info info;
-	int	i;
+	int				i;
+	t_stack			*stack_a;
+	t_stack_info	info;
 
 	info.disorder = 0;
 	info.word_count = 0;
-	stack_a = get_stack(--argc, ++argv, &info);
+	stack_a = get_stack(argc, argv, &info);
 	if (stack_a == NULL)
 	{
 		printf("RETURNED NULL\n");
@@ -57,7 +57,6 @@ void	ft_tester(int argc, char **argv)
 	}
 	i = 0;
 	print_stacks(stack_a, NULL);
-
 	printf("%f", info.disorder);
 	printf("\n%d", info.word_count);
 	free(stack_a);
@@ -66,6 +65,8 @@ void	ft_tester(int argc, char **argv)
 
 int	main(int argc, char **argv)
 {
+	if (argc < 2)
+		return (NULL);
 	ft_tester(argc, argv);
 	return (0);
 }

@@ -6,7 +6,7 @@
 /*   By: helabiad <helabiad@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/08 10:19:53 by helabiad          #+#    #+#             */
-/*   Updated: 2026/12/08 17:34:40 by helabiad         ###   ########.fr       */
+/*   Updated: 2026/12/08 18:20:49 by helabiad         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -18,6 +18,7 @@
 # include <stdlib.h>
 
 # include "parsing/parsing.h"
+
 typedef struct s_stack
 {
 	int				content;
