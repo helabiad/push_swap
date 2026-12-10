@@ -6,7 +6,7 @@
 /*   By: helabiad <helabiad@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/08 10:19:53 by helabiad          #+#    #+#             */
-/*   Updated: 2026/12/10 14:31:51 by helabiad         ###   ########.fr       */
+/*   Updated: 2026/12/10 17:30:53 by helabiad         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -43,6 +43,7 @@ typedef struct s_ops
 	int	rra;
 	int	rrb;
 	int	rrr;
+	int	total_op;
 }	t_ops;
 
 typedef enum en_strategy
