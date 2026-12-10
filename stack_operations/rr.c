@@ -6,14 +6,17 @@
 /*   By: helabiad <helabiad@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/08 11:38:33 by helabiad          #+#    #+#             */
-/*   Updated: 2026/12/08 11:54:25 by helabiad         ###   ########.fr       */
+/*   Updated: 2026/12/10 17:24:48 by helabiad         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "operations.h"
 
-void	rr(t_stack **stack_a, t_stack **stack_b)
+int	rr(t_stack **stack_a, t_stack **stack_b, int *op_rr)
 {
-	ra(stack_a);
-	rb(stack_b);
+	if (ft_rotate(stack_a) == 0 && ft_rotate(stack_b) == 0)
+		return (0);
+	ft_printf("rr\n");
+	(*op_rr)++;
+	return (1);
 }

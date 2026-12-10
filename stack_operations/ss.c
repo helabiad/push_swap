@@ -6,14 +6,17 @@
 /*   By: helabiad <helabiad@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/08 11:31:43 by helabiad          #+#    #+#             */
-/*   Updated: 2026/12/08 11:54:41 by helabiad         ###   ########.fr       */
+/*   Updated: 2026/12/10 17:24:36 by helabiad         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "operations.h"
 
-void	ss(t_stack *stack_a, t_stack *stack_b)
+int	ss(t_stack *stack_a, t_stack *stack_b, int *op_ss)
 {
-	sa(stack_a);
-	sb(stack_b);
+	if (ft_swap(stack_a) == 0 && ft_swap(stack_b) == 0)
+		return (0);
+	ft_printf("ss\n");
+	(*op_ss)++;
+	return (1);
 }

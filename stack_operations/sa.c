@@ -6,13 +6,17 @@
 /*   By: helabiad <helabiad@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/08 11:25:33 by helabiad          #+#    #+#             */
-/*   Updated: 2026/12/08 11:54:35 by helabiad         ###   ########.fr       */
+/*   Updated: 2026/12/10 17:14:06 by helabiad         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "operations.h"
 
-void	sa(t_stack *stack_a)
+int	sa(t_stack *stack_a, int *op_sa)
 {
-	ft_swap(stack_a);
+	if (ft_swap(stack_a) == 0)
+		return (0);
+	ft_printf("sa\n");
+	(*op_sa)++;
+	return (1);
 }
