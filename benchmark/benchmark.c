@@ -6,7 +6,7 @@
 /*   By: helabiad <helabiad@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/10 18:19:45 by helabiad          #+#    #+#             */
-/*   Updated: 2026/12/10 18:53:01 by helabiad         ###   ########.fr       */
+/*   Updated: 2026/12/10 20:17:50 by helabiad         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -38,12 +38,12 @@ void	print_benchmark(t_stack_info info, t_ops ops)
 {
 	if (info.bench == 0)
 		return ;
-	ft_printf("[bench] disorder: %f%\n", info.disorder * 100.00);
-	ft_printf("[bench] strategy: %s\n",
+	ft_printf(2, "[bench] disorder: %f%\n", info.disorder * 100.00);
+	ft_printf(2, "[bench] strategy: %s\n",
 		get_strategy(info.strategy_flags, info.disorder));
-	ft_printf("[bench] total_ops: %d\n", ops.total_op);
-	ft_printf("[bench] sa:  %d  sb:  %d  ss:  %d  ", ops.sa, ops.sb, ops.ss);
-	ft_printf("pa:  %d  pb:  %d\n", ops.pa, ops.pb);
-	ft_printf("[bench] ra:  %d  rb:  %d  rr:  %d  ", ops.ra, ops.rb, ops.rr);
-	ft_printf("rra:  %d  rrb:  %d  rrr:  %d", ops.rra, ops.rrb, ops.rrr);
+	ft_printf(2, "[bench] total_ops: %d\n", ops.total_op);
+	ft_printf(2, "[bench] sa:  %d  sb:  %d  ss:  %d  ", ops.sa, ops.sb, ops.ss);
+	ft_printf(2, "pa:  %d  pb:  %d\n", ops.pa, ops.pb);
+	ft_printf(2, "[bench] ra:  %d  rb:  %d  rr:  %d  ", ops.ra, ops.rb, ops.rr);
+	ft_printf(2, "rra:  %d  rrb:  %d  rrr:  %d", ops.rra, ops.rrb, ops.rrr);
 }
