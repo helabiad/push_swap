@@ -6,23 +6,23 @@
 /*   By: helabiad <helabiad@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/02 17:09:51 by helabiad          #+#    #+#             */
-/*   Updated: 2026/11/03 00:20:26 by helabiad         ###   ########.fr       */
+/*   Updated: 2026/12/10 20:13:55 by helabiad         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "ft_printf.h"
 
-static int	ft_print_next(const char *format, va_list args, int *i)
+static int	ft_print_next(const char *format, va_list args, int *i, int fd)
 {
 	if (format[*i] == '%')
 	{
 		(*i)++;
-		return (ft_handle_format(format[(*i)++], args));
+		return (ft_handle_format(format[(*i)++], args, fd));
 	}
-	return (ft_putchar(format[(*i)++]));
+	return (ft_putchar(format[(*i)++], fd));
 }
 
-int	ft_printf(const char *format, ...)
+int	ft_printf(int fd, const char *format, ...)
 {
 	va_list	args;
 	int		i;
@@ -36,7 +36,7 @@ int	ft_printf(const char *format, ...)
 	total_len = 0;
 	while (format[i] != '\0')
 	{
-		len = ft_print_next(format, args, &i);
+		len = ft_print_next(format, args, &i, fd);
 		if (len == -1)
 		{
 			va_end(args);

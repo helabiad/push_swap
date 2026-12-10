@@ -6,7 +6,7 @@
 /*   By: helabiad <helabiad@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/08 11:25:33 by helabiad          #+#    #+#             */
-/*   Updated: 2026/12/10 17:14:06 by helabiad         ###   ########.fr       */
+/*   Updated: 2026/12/10 20:11:56 by helabiad         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -16,7 +16,7 @@ int	sa(t_stack *stack_a, int *op_sa)
 {
 	if (ft_swap(stack_a) == 0)
 		return (0);
-	ft_printf("sa\n");
+	ft_printf(1, "sa\n");
 	(*op_sa)++;
 	return (1);
 }

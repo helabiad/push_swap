@@ -6,7 +6,7 @@
 /*   By: helabiad <helabiad@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/28 10:02:26 by helabiad          #+#    #+#             */
-/*   Updated: 2026/12/10 14:58:45 by helabiad         ###   ########.fr       */
+/*   Updated: 2026/12/10 20:13:07 by helabiad         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -16,28 +16,28 @@ void	print_result(t_stack *stack_a, t_stack *stack_b)
 {
 	while (stack_a != NULL || stack_b != NULL)
 	{
-		ft_printf("+-------+        +-------+\n");
+		ft_printf(1, "+-------+        +-------+\n");
 		if (stack_a != NULL)
 		{
-			ft_printf("|  %d  	|        ", stack_a->content);
+			ft_printf(1, "|  %d  	|        ", stack_a->content);
 			stack_a = stack_a->next;
 		}
 		else
-			ft_printf("|       	|        ");
+			ft_printf(1, "|       	|        ");
 		if (stack_b != NULL)
 		{
-			ft_printf("|  %d  |\n", stack_b->content);
+			ft_printf(1, "|  %d  |\n", stack_b->content);
 			stack_b = stack_b->next;
 		}
 		else
-			ft_printf("|       |\n");
+			ft_printf(1, "|       |\n");
 	}
-	ft_printf("+-------+        +-------+\n\n");
+	ft_printf(1, "+-------+        +-------+\n\n");
 }
 
 void	print_stacks(t_stack *stack_a, t_stack *stack_b)
 {
-	ft_printf("\n\n stack A          stack B\n");
+	ft_printf(1, "\n\n stack A          stack B\n");
 	print_result(stack_a, stack_b);
 }
 
@@ -68,17 +68,17 @@ void	ft_tester(int argc, char **argv)
 	stack_a = get_stack(argc, argv, &info);
 	if (stack_a == NULL)
 	{
-		ft_printf("RETURNED NULL\n");
+		ft_printf(1, "RETURNED NULL\n");
 		return ;
 	}
 	i = 0;
 	printf("%f\n", info.disorder);
-	ft_printf("\n%d", info.word_count);
-	ft_printf("\nsimple = %d\n", info.strategy_flags[simple]);
-	ft_printf("medium = %d\n", info.strategy_flags[medium]);
-	ft_printf("complex = %d\n", info.strategy_flags[complex]);
-	ft_printf("adaptive = %d\n", info.strategy_flags[adaptive]);
-	ft_printf("bench = %d\n", info.bench);
+	ft_printf(1, "\n%d", info.word_count);
+	ft_printf(1, "\nsimple = %d\n", info.strategy_flags[simple]);
+	ft_printf(1, "medium = %d\n", info.strategy_flags[medium]);
+	ft_printf(1, "complex = %d\n", info.strategy_flags[complex]);
+	ft_printf(1, "adaptive = %d\n", info.strategy_flags[adaptive]);
+	ft_printf(1, "bench = %d\n", info.bench);
 	free(stack_a);
 	return ;
 }

@@ -6,7 +6,7 @@
 /*   By: helabiad <helabiad@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/08 11:37:17 by helabiad          #+#    #+#             */
-/*   Updated: 2026/12/10 17:12:46 by helabiad         ###   ########.fr       */
+/*   Updated: 2026/12/10 20:11:26 by helabiad         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -16,7 +16,7 @@ int	rb(t_stack **stack_b, int *op_rb)
 {
 	if (ft_rotate(stack_b) == 0)
 		return (0);
-	ft_printf("rb\n");
+	ft_printf(1, "rb\n");
 	(*op_rb)++;
 	return (1);
 }

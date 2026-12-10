@@ -6,22 +6,22 @@
 /*   By: helabiad <helabiad@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/01 13:49:23 by helabiad          #+#    #+#             */
-/*   Updated: 2026/11/01 17:34:24 by helabiad         ###   ########.fr       */
+/*   Updated: 2026/12/10 20:09:48 by helabiad         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "ft_printf.h"
 
-int	ft_putstr(const char *str)
+int	ft_putstr(const char *str, int fd)
 {
 	int	i;
 
 	if (str == NULL)
-		i = (int)write(1, "(null)", 6);
+		i = (int)write(fd, "(null)", 6);
 	else
 	{
 		i = (int)ft_strlen(str);
-		i = (int)write(1, str, i);
+		i = (int)write(fd, str, i);
 	}
 	return (i);
 }
