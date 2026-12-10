@@ -6,11 +6,11 @@
 /*   By: helabiad <helabiad@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/28 14:48:29 by helabiad          #+#    #+#             */
-/*   Updated: 2026/12/08 18:16:22 by helabiad         ###   ########.fr       */
+/*   Updated: 2026/12/10 15:10:10 by helabiad         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include "parsing.h"
+#include "../push_swap.h"
 
 static void	free_words(char **words)
 {
@@ -77,18 +77,21 @@ static int	has_duplicates(int *arr, int words_nb, float *disorder)
 	return (0);
 }
 
-int	*parse_input(int argc, char **argv, int *words_nb, float *disorder)
+int	*parse_input(int argc, char **argv, t_stack_info *info)
 {
 	char	**words;
 	int		*arr;
 
-	words = split_arguments(argc, argv, words_nb);
+	parse_options(&argc, &argv, info);
+	if (argc == 0)
+		return (NULL);
+	words = split_arguments(argc, argv, &(info->word_count));
 	if (words == NULL)
 		return (NULL);
-	arr = convert_words_to_int(words, *words_nb);
+	arr = convert_words_to_int(words, info->word_count);
 	if (arr == NULL)
 		return (NULL);
-	if (has_duplicates(arr, *words_nb, disorder) == 1)
+	if (has_duplicates(arr, info->word_count, &(info->disorder)) == 1)
 		return (free(arr), NULL);
 	return (arr);
 }

@@ -6,17 +6,14 @@
 /*   By: helabiad <helabiad@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/08 10:19:53 by helabiad          #+#    #+#             */
-/*   Updated: 2026/12/08 18:20:49 by helabiad         ###   ########.fr       */
+/*   Updated: 2026/12/10 14:31:51 by helabiad         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #ifndef PUSH_SWAP_H
 # define PUSH_SWAP_H
 
-# include <stdio.h>
-# include <unistd.h>
-# include <stdlib.h>
-
+# include "ft_printf/ft_printf.h"
 # include "parsing/parsing.h"
 
 typedef struct s_stack
@@ -29,6 +26,8 @@ typedef struct s_stack_info
 {
 	float	disorder;
 	int		word_count;
+	int		strategy_flags[4];
+	int		bench;
 }	t_stack_info;
 
 typedef struct s_ops
@@ -45,6 +44,14 @@ typedef struct s_ops
 	int	rrb;
 	int	rrr;
 }	t_ops;
+
+typedef enum en_strategy
+{
+	simple,
+	medium,
+	complex,
+	adaptive
+}	t_en_strategy;
 
 t_stack	*get_stack(int argc, char **argv, t_stack_info *info);
 

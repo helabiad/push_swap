@@ -6,7 +6,7 @@
 /*   By: helabiad <helabiad@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/01 18:38:44 by helabiad          #+#    #+#             */
-/*   Updated: 2026/12/08 18:12:10 by helabiad         ###   ########.fr       */
+/*   Updated: 2026/12/10 14:34:51 by helabiad         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -45,7 +45,7 @@ t_stack	*get_stack(int argc, char **argv, t_stack_info *info)
 
 	if (info == NULL || argv == NULL || argc <= 0)
 		return (NULL);
-	arr = parse_input(argc, argv, &(info->word_count), &(info->disorder));
+	arr = parse_input(argc, argv, info);
 	if (arr == NULL)
 		return (NULL);
 	stack_a = creat_stack(arr, info->word_count);
