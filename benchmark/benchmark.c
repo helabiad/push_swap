@@ -6,7 +6,7 @@
 /*   By: helabiad <helabiad@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/10 18:19:45 by helabiad          #+#    #+#             */
-/*   Updated: 2026/12/11 06:57:17 by helabiad         ###   ########.fr       */
+/*   Updated: 2026/12/11 09:33:23 by helabiad         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -38,7 +38,7 @@ void	print_benchmark(t_stack_info info, t_ops ops, int fd)
 {
 	if (info.bench == 0)
 		return ;
-	ft_printf(fd, "[bench] disorder: %f%\n", info.disorder * 100.00);
+	ft_printf(fd, "[bench] disorder: %f%%\n", info.disorder * 100.00);
 	ft_printf(fd, "[bench] strategy: %s\n",
 		get_strategy(info.strategy_flags, info.disorder));
 	ft_printf(fd, "[bench] total_ops: %d\n", ops.total_op);
