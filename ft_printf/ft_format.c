@@ -6,7 +6,7 @@
 /*   By: helabiad <helabiad@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/01 10:58:34 by helabiad          #+#    #+#             */
-/*   Updated: 2026/12/11 08:16:55 by helabiad         ###   ########.fr       */
+/*   Updated: 2026/12/11 20:03:11 by helabiad         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -31,6 +31,6 @@ int	ft_handle_format(const char format, va_list args, int fd)
 	if (format == '%')
 		return (ft_putchar('%', fd));
 	if (format == 'f')
-		return (ft_putfloat(va_arg(args, double), 6, fd));
+		return (ft_putfloat(va_arg(args, double), 2, fd));
 	return (-1);
 }
