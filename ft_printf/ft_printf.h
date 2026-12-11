@@ -6,7 +6,7 @@
 /*   By: helabiad <helabiad@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/01 10:50:48 by helabiad          #+#    #+#             */
-/*   Updated: 2026/12/10 20:05:06 by helabiad         ###   ########.fr       */
+/*   Updated: 2026/12/11 08:30:21 by helabiad         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -28,6 +28,7 @@ int		ft_put_hex_lower(const unsigned int nbr, int fd);
 int		ft_put_hex_upper(const unsigned int nbr, int fd);
 int		ft_put_pointer(const void *ptr, int fd);
 size_t	ft_strlen(const char *s);
+int		ft_putfloat(double disorder, int precision, int fd);
 int		ft_printf(int fd, const char *format, ...);
 
 #endif

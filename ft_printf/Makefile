@@ -12,7 +12,8 @@ SRC = ft_printf.c \
 	ft_putstr.c \
 	ft_strlen.c \
 	ft_putnbr.c \
-	ft_format.c 
+	ft_format.c \
+	ft_putfloat.c
 
 OBJ = $(SRC:.c=.o)
 

@@ -6,23 +6,36 @@
 /*   By: helabiad <helabiad@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/08 20:09:22 by helabiad          #+#    #+#             */
-/*   Updated: 2026/12/10 14:20:45 by helabiad         ###   ########.fr       */
+/*   Updated: 2026/12/11 09:31:57 by helabiad         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-// #include "ft_printf.h"
+#include "ft_printf.h"
+#include <stdio.h>
 
-// int	ft_put_float(float disorder)
-// {
-// 	int	left;
-// 	int	right;
-// 	int	i;
+int	ft_putfloat(double disorder, int precision, int fd)
+{
+	float	right;
+	int		total;
+	int		counter;
+	int		i;
 
-// 	if (disorder == 0.0)
-// 		return (ft_putstr("00.00"));
-// 	i = 0;
-// 	right = 0;
-// 	while (right != 0)
-// 	{
-// 	}
-// }
+	right = disorder - (int)disorder;
+	counter = ft_putnbr((int)disorder, fd);
+	if (counter == -1 || ft_putchar('.', fd) == -1)
+		return (-1);
+	total = counter + 1;
+	i = 0;
+	while (i++ < precision)
+	{
+		right = right * 10;
+		counter = ft_putnbr((int)right, fd);
+		if (counter == -1)
+			return (-1);
+		total += counter;
+		if (i >= 2 && ((int)right > 0 || (int)disorder > 0))
+			i = precision;
+		right = right - (int)right;
+	}
+	return (total);
+}
