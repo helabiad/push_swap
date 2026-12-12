@@ -6,16 +6,14 @@
 /*   By: helabiad <helabiad@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/08 14:17:50 by helabiad          #+#    #+#             */
-/*   Updated: 2026/12/10 15:01:06 by helabiad         ###   ########.fr       */
+/*   Updated: 2026/12/12 08:21:40 by helabiad         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #ifndef PARSING_H
 # define PARSING_H
 
-# include <stdio.h>
-# include <unistd.h>
-# include <stdlib.h>
+# include "../stack.h"
 
 typedef struct s_stack_info	t_stack_info;
 

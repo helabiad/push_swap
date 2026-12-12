@@ -6,11 +6,11 @@
 /*   By: helabiad <helabiad@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/10 14:21:52 by helabiad          #+#    #+#             */
-/*   Updated: 2026/12/10 15:14:14 by helabiad         ###   ########.fr       */
+/*   Updated: 2026/12/12 08:17:41 by helabiad         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include "../push_swap.h"
+#include "parsing.h"
 
 static void	check_flags(char **argv, int *strategy_flags, int *flag_found)
 {
