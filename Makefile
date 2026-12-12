@@ -1,7 +1,8 @@
 CC = cc
 CFLAGS = -Wall -Wextra -Werror
 NAME = push_swap
-FT_PRINTF = ft_printf/libftprintf.a
+FT_PRINTF_DIR = ft_printf
+FT_PRINTF = $(FT_PRINTF_DIR)/libftprintf.a
 
 SRC = parsing/count_numeric_arg.c \
 	parsing/ft_atoi.c \
@@ -29,23 +30,24 @@ OBJ = $(SRC:.c=.o)
 
 all: $(NAME)
 
-$(FT_PRINTF):
-	$(MAKE) -C ft_printf
+$(NAME): $(OBJ) ft_printf_lib
+	$(CC) $(CFLAGS) $(OBJ) $(FT_PRINTF) -o $(NAME)
+
+ft_printf_lib:
+	$(MAKE) -C $(FT_PRINTF_DIR)
 
 %.o: %.c push_swap.h
 	$(CC) $(CFLAGS) -c $< -o $@
 
-$(NAME): $(OBJ) $(FT_PRINTF)
-	$(CC) $(CFLAGS) $(OBJ) $(FT_PRINTF) -o $(NAME)
-
 clean:
 	rm -f $(OBJ)
-	$(MAKE) -C ft_printf clean
+	$(MAKE) -C $(FT_PRINTF_DIR) clean
 
 fclean: clean
 	rm -f $(NAME)
-	$(MAKE) -C ft_printf fclean
+	$(MAKE) -C $(FT_PRINTF_DIR) fclean
 
 re: fclean all
-.PHONY: all clean fclean re
+
+.PHONY: all clean fclean re ft_printf_lib
 .SECONDARY:
