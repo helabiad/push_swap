@@ -12,6 +12,7 @@ SRC = parsing/count_numeric_arg.c \
 	parsing/get_arr_of_str.c \
 	stack_operations/second_to_last.c \
 	stack_operations/operations_utils.c \
+	stack_operations/ops_counter.c \
 	stack_operations/sa.c \
 	stack_operations/sb.c \
 	stack_operations/ss.c \
@@ -24,6 +25,7 @@ SRC = parsing/count_numeric_arg.c \
 	stack_operations/rrb.c \
 	stack_operations/rrr.c \
 	stack_creation/creat_stack.c \
+	algorithms/simple/simple_sort.c \
 	push_swap.c
 
 OBJ = $(SRC:.c=.o)
