@@ -6,7 +6,7 @@
 /*   By: helabiad <helabiad@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/12 07:51:16 by helabiad          #+#    #+#             */
-/*   Updated: 2026/12/12 18:58:49 by helabiad         ###   ########.fr       */
+/*   Updated: 2026/12/13 07:08:41 by helabiad         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,27 +14,24 @@
 
 int	selection_sort(t_stack *stack_a, int word_count)
 {
-	int		i;
-	int		min;
-	t_stack	*head;
+	int	i;
+	int	index;
+	int	min;
 
-	head = stack_a;
-	min = stack_a->content;
 	i = 0;
+	index = 0;
+	min = stack_a->content;
 	while (i < word_count && stack_a->next != NULL)
 	{
 		stack_a = stack_a->next;
 		if (min > stack_a->content)
+		{
 			min = stack_a->content;
+			index = i + 1;
+		}
 		i++;
 	}
-	i = 0;
-	while (i < word_count && min != head->content && head != NULL)
-	{
-		head = head->next;
-		i++;
-	}
-	return (i);
+	return (index);
 }
 
 void	sort(t_stack **stack_a, t_stack **stack_b,
@@ -64,7 +61,7 @@ void	sort(t_stack **stack_a, t_stack **stack_b,
 	}
 }
 
-t_ops	simplea(t_stack **stack_a, t_stack **stack_b, t_stack_info info)
+t_ops	simple_sort(t_stack **stack_a, t_stack **stack_b, t_stack_info info)
 {
 	int		i;
 	int		word_count;
