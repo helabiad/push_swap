@@ -1,13 +1,8 @@
 CC = cc
-CFLAGS = -Wall -Wextra -Werror
+CFLAGS = -g -Wall -Wextra -Werror
 NAME = libftprintf.a
 
 SRC = ft_printf.c \
-	ft_put_hex_lower.c \
-	ft_put_hex_upper.c \
-	ft_put_hex.c \
-	ft_put_pointer.c \
-	ft_put_unsigned_nbr.c \
 	ft_putchar.c \
 	ft_putstr.c \
 	ft_strlen.c \
