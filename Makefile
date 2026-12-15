@@ -1,5 +1,5 @@
 CC = cc
-CFLAGS = -Wall -Wextra -Werror
+CFLAGS = -g -Wall -Wextra -Werror
 NAME = push_swap
 FT_PRINTF_DIR = ft_printf
 FT_PRINTF = $(FT_PRINTF_DIR)/libftprintf.a
@@ -26,6 +26,8 @@ SRC = parsing/count_numeric_arg.c \
 	stack_operations/rrr.c \
 	stack_creation/creat_stack.c \
 	algorithms/simple/simple_sort.c \
+	algorithms/medium/medium.c \
+	benchmark/benchmark.c \
 	push_swap.c
 
 OBJ = $(SRC:.c=.o)

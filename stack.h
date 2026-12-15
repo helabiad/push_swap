@@ -6,7 +6,7 @@
 /*   By: helabiad <helabiad@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/12 08:18:22 by helabiad          #+#    #+#             */
-/*   Updated: 2026/12/12 16:02:23 by helabiad         ###   ########.fr       */
+/*   Updated: 2026/12/15 14:09:19 by helabiad         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -20,6 +20,7 @@
 typedef struct s_stack
 {
 	int				content;
+	int				rank;
 	struct s_stack	*next;
 }	t_stack;
 

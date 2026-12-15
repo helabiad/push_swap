@@ -6,7 +6,7 @@
 /*   By: helabiad <helabiad@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/28 10:02:26 by helabiad          #+#    #+#             */
-/*   Updated: 2026/12/10 20:13:07 by helabiad         ###   ########.fr       */
+/*   Updated: 2026/12/15 16:27:23 by helabiad         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -60,27 +60,31 @@ static t_stack_info	init_stack_info(void)
 
 void	ft_tester(int argc, char **argv)
 {
-	int				i;
 	t_stack			*stack_a;
+	t_stack			*stack_b;
 	t_stack_info	info;
+	t_ops			ops;
+	t_stack			*tmp;
 
+	stack_b = NULL;
 	info = init_stack_info();
 	stack_a = get_stack(argc, argv, &info);
+	tmp = stack_a;
 	if (stack_a == NULL)
 	{
 		ft_printf(1, "RETURNED NULL\n");
 		return ;
 	}
-	i = 0;
-	printf("%f\n", info.disorder);
-	ft_printf(1, "\n%d", info.word_count);
-	ft_printf(1, "\nsimple = %d\n", info.strategy_flags[simple]);
-	ft_printf(1, "medium = %d\n", info.strategy_flags[medium]);
-	ft_printf(1, "complex = %d\n", info.strategy_flags[complex]);
-	ft_printf(1, "adaptive = %d\n", info.strategy_flags[adaptive]);
-	ft_printf(1, "bench = %d\n", info.bench);
-	free(stack_a);
-	return ;
+	print_stacks(stack_a, stack_b);
+	// ops = simple_sort(&stack_a, &stack_b, info);
+	// print_stacks(stack_a, stack_b);
+	// ft_printf(1, "total = %d\n", ops.total_op);
+	// ft_printf(1, "disorder = %f\n", info.disorder * 100.00);
+	// printf("disroder = %f\n", info.disorder);
+	ops = medium_sort(&stack_a, &stack_b, info);
+	print_stacks(stack_a, stack_b);
+	 print_benchmark(info, ops, 1);
+	free(tmp);
 }
 
 int	main(int argc, char **argv)
