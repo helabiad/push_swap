@@ -6,7 +6,7 @@
 /*   By: helabiad <helabiad@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/28 10:02:26 by helabiad          #+#    #+#             */
-/*   Updated: 2026/12/15 16:27:23 by helabiad         ###   ########.fr       */
+/*   Updated: 2026/12/17 18:54:20 by helabiad         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -75,15 +75,9 @@ void	ft_tester(int argc, char **argv)
 		ft_printf(1, "RETURNED NULL\n");
 		return ;
 	}
+	ops = select_algorithm(&stack_a, &stack_b, info);
 	print_stacks(stack_a, stack_b);
-	// ops = simple_sort(&stack_a, &stack_b, info);
-	// print_stacks(stack_a, stack_b);
-	// ft_printf(1, "total = %d\n", ops.total_op);
-	// ft_printf(1, "disorder = %f\n", info.disorder * 100.00);
-	// printf("disroder = %f\n", info.disorder);
-	ops = medium_sort(&stack_a, &stack_b, info);
-	print_stacks(stack_a, stack_b);
-	 print_benchmark(info, ops, 1);
+	print_benchmark(info, ops, 1);
 	free(tmp);
 }
 

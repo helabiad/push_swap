@@ -6,7 +6,7 @@
 /*   By: helabiad <helabiad@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/12 07:51:16 by helabiad          #+#    #+#             */
-/*   Updated: 2026/12/13 07:08:41 by helabiad         ###   ########.fr       */
+/*   Updated: 2026/12/17 20:09:48 by helabiad         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -69,7 +69,7 @@ t_ops	simple_sort(t_stack **stack_a, t_stack **stack_b, t_stack_info info)
 
 	i = 0;
 	info.index = 0;
-	ops = ops_number();
+	ops = init_ops();
 	word_count = info.word_count;
 	while (i < word_count)
 	{

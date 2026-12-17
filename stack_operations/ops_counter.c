@@ -6,13 +6,13 @@
 /*   By: helabiad <helabiad@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/12 18:42:42 by helabiad          #+#    #+#             */
-/*   Updated: 2026/12/12 18:53:01 by helabiad         ###   ########.fr       */
+/*   Updated: 2026/12/17 20:09:48 by helabiad         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "operations.h"
 
-t_ops	ops_number(void)
+t_ops	init_ops(void)
 {
 	t_ops	ops;
 
