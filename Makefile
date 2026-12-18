@@ -26,6 +26,7 @@ SRC = parsing/count_numeric_arg.c \
 	stack_operations/rrr.c \
 	stack_creation/creat_stack.c \
 	algorithms/algorithm_selector.c \
+	algorithms/assign_ranks.c \
 	algorithms/simple/simple_sort.c \
 	algorithms/medium/medium.c \
 	algorithms/complex/complex.c \
