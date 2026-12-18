@@ -6,7 +6,7 @@
 /*   By: helabiad <helabiad@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/12 07:37:03 by helabiad          #+#    #+#             */
-/*   Updated: 2026/12/17 20:46:03 by helabiad         ###   ########.fr       */
+/*   Updated: 2026/12/18 11:39:41 by helabiad         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -16,11 +16,11 @@
 # include "../stack.h"
 # include "../stack_operations/operations.h"
 
-t_ops	simple_sort(t_stack **stack_a, t_stack **stack_b, t_stack_info info);
-
-void	assign_ranks(t_stack *stack_a, int word_count);
-t_ops	chunk_sort(t_stack **stack_a, t_stack **stack_b, t_stack_info info);
+int		assign_ranks(t_stack *stack_a, int word_count);
 t_ops	select_algorithm(t_stack **stack_a,
 			t_stack **stack_b, t_stack_info info);
 
+t_ops	simple_sort(t_stack **stack_a, t_stack **stack_b, t_stack_info info);
+t_ops	chunk_sort(t_stack **stack_a, t_stack **stack_b, t_stack_info info);
+t_ops	complex_sort(t_stack **stack_a, t_stack **stack_b, t_stack_info info);
 #endif

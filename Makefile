@@ -28,6 +28,7 @@ SRC = parsing/count_numeric_arg.c \
 	algorithms/algorithm_selector.c \
 	algorithms/simple/simple_sort.c \
 	algorithms/medium/medium.c \
+	algorithms/complex/complex.c \
 	benchmark/benchmark.c \
 	push_swap.c
 
