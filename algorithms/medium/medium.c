@@ -6,7 +6,7 @@
 /*   By: helabiad <helabiad@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/13 13:50:53 by helabiad          #+#    #+#             */
-/*   Updated: 2026/12/18 14:19:13 by helabiad         ###   ########.fr       */
+/*   Updated: 2026/12/19 07:32:35 by helabiad         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -35,7 +35,6 @@ void	distribute_to_b(t_stack **stack_a, t_stack **stack_b,
 	sqrt_word_count = sqrt_floor(info.word_count);
 	assign_ranks(*stack_a, info.word_count);
 	counter = sqrt_word_count;
-	*ops = init_ops();
 	while (*stack_a != NULL)
 	{
 		if ((*stack_a)->rank < counter)
@@ -81,6 +80,7 @@ t_ops	chunk_sort(t_stack **stack_a, t_stack **stack_b, t_stack_info info)
 {
 	t_ops	ops;
 
+	ops = (t_ops){0};
 	distribute_to_b(stack_a, stack_b, &ops, info);
 	collect_to_a(stack_a, stack_b, &ops, info);
 	ops.total_op = totalops(ops);

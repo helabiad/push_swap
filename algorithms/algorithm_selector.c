@@ -6,7 +6,7 @@
 /*   By: helabiad <helabiad@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/17 14:43:25 by helabiad          #+#    #+#             */
-/*   Updated: 2026/12/18 14:01:36 by helabiad         ###   ########.fr       */
+/*   Updated: 2026/12/19 07:31:25 by helabiad         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -17,7 +17,9 @@ t_ops	select_algorithm(t_stack **stack_a,
 {
 	t_ops	ops;
 
-	ops = init_ops();
+	ops = (t_ops){0};
+	if (info.disorder == 0)
+		return (ops);
 	if (info.strategy_flags[simple] == 1)
 		return (simple_sort(stack_a, stack_b, info));
 	if (info.strategy_flags[medium] == 1)
@@ -33,5 +35,4 @@ t_ops	select_algorithm(t_stack **stack_a,
 		else
 			return (complex_sort(stack_a, stack_b, info));
 	}
-	return (ops);
 }

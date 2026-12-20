@@ -6,7 +6,7 @@
 /*   By: helabiad <helabiad@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/17 20:47:23 by helabiad          #+#    #+#             */
-/*   Updated: 2026/12/18 11:39:07 by helabiad         ###   ########.fr       */
+/*   Updated: 2026/12/19 07:31:58 by helabiad         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -33,7 +33,7 @@ t_ops	complex_sort(t_stack **stack_a, t_stack **stack_b, t_stack_info info)
 	int		max_bits;
 	int		i;
 
-	ops = init_ops();
+	ops = (t_ops){0};
 	max_rank = assign_ranks(*stack_a, info.word_count);
 	max_bits = get_max_bit(max_rank);
 	bit = 0;

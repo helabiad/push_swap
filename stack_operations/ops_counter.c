@@ -6,30 +6,11 @@
 /*   By: helabiad <helabiad@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/12 18:42:42 by helabiad          #+#    #+#             */
-/*   Updated: 2026/12/17 20:09:48 by helabiad         ###   ########.fr       */
+/*   Updated: 2026/12/19 07:34:02 by helabiad         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "operations.h"
-
-t_ops	init_ops(void)
-{
-	t_ops	ops;
-
-	ops.sa = 0;
-	ops.sb = 0;
-	ops.ss = 0;
-	ops.pa = 0;
-	ops.pb = 0;
-	ops.ra = 0;
-	ops.rb = 0;
-	ops.rr = 0;
-	ops.rra = 0;
-	ops.rrb = 0;
-	ops.rrr = 0;
-	ops.total_op = 0;
-	return (ops);
-}
 
 int	totalops(t_ops ops)
 {
