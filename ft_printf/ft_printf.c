@@ -6,7 +6,7 @@
 /*   By: helabiad <helabiad@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/02 17:09:51 by helabiad          #+#    #+#             */
-/*   Updated: 2026/12/10 20:13:55 by helabiad         ###   ########.fr       */
+/*   Updated: 2026/12/20 10:50:31 by helabiad         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -29,7 +29,7 @@ int	ft_printf(int fd, const char *format, ...)
 	int		len;
 	int		total_len;
 
-	if (format == NULL)
+	if (fd < 0 || format == NULL)
 		return (-1);
 	va_start(args, format);
 	i = 0;

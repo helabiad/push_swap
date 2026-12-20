@@ -6,7 +6,7 @@
 /*   By: helabiad <helabiad@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/28 10:02:26 by helabiad          #+#    #+#             */
-/*   Updated: 2026/12/18 11:03:32 by helabiad         ###   ########.fr       */
+/*   Updated: 2026/12/19 07:38:25 by helabiad         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -41,50 +41,33 @@ void	print_stacks(t_stack *stack_a, t_stack *stack_b)
 	print_result(stack_a, stack_b);
 }
 
-static t_stack_info	init_stack_info(void)
-{
-	int				i;
-	t_stack_info	info;
-
-	info.word_count = 0;
-	info.disorder = 0;
-	info.bench = 0;
-	i = 0;
-	while (i < 4)
-	{
-		info.strategy_flags[i] = 0;
-		i++;
-	}
-	return (info);
-}
-
-void	ft_tester(int argc, char **argv)
+void	run_push_swap(int argc, char **argv)
 {
 	t_stack			*stack_a;
 	t_stack			*stack_b;
+	t_stack			*tmp;
 	t_stack_info	info;
 	t_ops			ops;
-	t_stack			*tmp;
 
 	stack_b = NULL;
-	info = init_stack_info();
+	info = (t_stack_info){0};
 	stack_a = get_stack(argc, argv, &info);
-	tmp = stack_a;
 	if (stack_a == NULL)
 	{
-		ft_printf(1, "RETURNED NULL\n");
+		ft_printf(2, "Error\n");
 		return ;
 	}
+	tmp = stack_a;
 	ops = select_algorithm(&stack_a, &stack_b, info);
 	print_stacks(stack_a, stack_b);
-	print_benchmark(info, ops, 1);
+	print_benchmark(info, ops, 2);
 	free(tmp);
 }
 
 int	main(int argc, char **argv)
 {
-	if (argc < 2)
+	if (argc < 1)
 		return (0);
-	ft_tester(--argc, ++argv);
+	run_push_swap(--argc, ++argv);
 	return (0);
 }
