@@ -6,7 +6,7 @@
 /*   By: helabiad <helabiad@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/13 13:50:53 by helabiad          #+#    #+#             */
-/*   Updated: 2026/12/19 07:32:35 by helabiad         ###   ########.fr       */
+/*   Updated: 2026/12/20 17:09:06 by helabiad         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -76,7 +76,7 @@ void	collect_to_a(t_stack **stack_a, t_stack **stack_b,
 	}
 }
 
-t_ops	chunk_sort(t_stack **stack_a, t_stack **stack_b, t_stack_info info)
+t_ops	medium_sort(t_stack **stack_a, t_stack **stack_b, t_stack_info info)
 {
 	t_ops	ops;
 
