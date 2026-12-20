@@ -6,7 +6,7 @@
 /*   By: helabiad <helabiad@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/20 07:53:15 by helabiad          #+#    #+#             */
-/*   Updated: 2026/12/20 11:10:57 by helabiad         ###   ########.fr       */
+/*   Updated: 2026/12/20 11:29:33 by helabiad         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -103,7 +103,7 @@ int	main(int argc, char **argv)
 	t_ops	ops;
 
 	ops = (t_ops){0};
-	if (argc < 1)
+	if (argc <= 1)
 		return (0);
 	run_checker(--argc, ++argv, &ops);
 	return (0);
