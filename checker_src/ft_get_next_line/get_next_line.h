@@ -6,7 +6,7 @@
 /*   By: helabiad <helabiad@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/18 13:04:07 by helabiad          #+#    #+#             */
-/*   Updated: 2026/12/20 07:37:28 by helabiad         ###   ########.fr       */
+/*   Updated: 2026/12/22 10:15:01 by helabiad         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -15,7 +15,6 @@
 
 # include <stdlib.h>
 # include <unistd.h>
-# include <stdio.h>
 # include <fcntl.h>
 
 # ifndef BUFFER_SIZE

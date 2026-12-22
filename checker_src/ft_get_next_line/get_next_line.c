@@ -6,7 +6,7 @@
 /*   By: helabiad <helabiad@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/18 13:03:30 by helabiad          #+#    #+#             */
-/*   Updated: 2026/12/20 10:28:45 by helabiad         ###   ########.fr       */
+/*   Updated: 2026/12/22 10:10:02 by helabiad         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -76,7 +76,11 @@ char	*get_next_line(int fd)
 	static char	*saved = NULL;
 
 	if (fd < 0 || BUFFER_SIZE <= 0)
+	{
+		free(saved);
+		saved = NULL;
 		return (NULL);
+	}
 	line = ft_get_line(&saved, fd);
 	if (line == NULL)
 	{

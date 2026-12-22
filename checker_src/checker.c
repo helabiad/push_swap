@@ -6,7 +6,7 @@
 /*   By: helabiad <helabiad@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/20 07:53:15 by helabiad          #+#    #+#             */
-/*   Updated: 2026/12/20 11:29:33 by helabiad         ###   ########.fr       */
+/*   Updated: 2026/12/22 10:13:34 by helabiad         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -69,6 +69,14 @@ int	check_operation(t_stack **stack_a, t_stack **stack_b,
 		return (-1);
 }
 
+void	print_result(t_stack *stack_a, int word_count)
+{
+	if (calculate_disorder(stack_a, word_count) == 0)
+		ft_printf(1, "OK");
+	else
+		ft_printf(1, "KO");
+}
+
 int	run_checker(int argc, char **argv, t_ops *ops)
 {
 	t_stack			*stack_a;
@@ -89,13 +97,13 @@ int	run_checker(int argc, char **argv, t_ops *ops)
 		if (line == NULL)
 			break ;
 		if (check_operation(&stack_a, &stack_b, ops, line) == -1)
+		{
+			get_next_line(-1);
 			return (ft_printf(2, "Error\n"), free(tmp), free(line), 0);
+		}
 		free(line);
 	}
-	if (calculate_disorder(stack_a, info.word_count) == 0)
-		return (free(tmp), ft_printf(1, "OK"), 1);
-	else
-		return (free(tmp), ft_printf(1, "KO"), 1);
+	return (print_result(stack_a, info.word_count), free(tmp), 1);
 }
 
 int	main(int argc, char **argv)
