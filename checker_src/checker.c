@@ -6,7 +6,7 @@
 /*   By: helabiad <helabiad@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/20 07:53:15 by helabiad          #+#    #+#             */
-/*   Updated: 2026/12/22 14:32:34 by helabiad         ###   ########.fr       */
+/*   Updated: 2026/12/22 16:40:22 by helabiad         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -72,9 +72,9 @@ int	check_operation(t_stack **stack_a, t_stack **stack_b,
 void	print_result(t_stack *stack_a, t_stack *stack_b, int word_count)
 {
 	if (stack_b == NULL && calculate_disorder(stack_a, word_count) == 0)
-		ft_printf(1, "OK");
+		ft_printf(1, "OK\n");
 	else
-		ft_printf(1, "KO");
+		ft_printf(1, "KO\n");
 }
 
 int	run_checker(int argc, char **argv, t_ops *ops)
