@@ -6,14 +6,13 @@
 /*   By: helabiad <helabiad@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/12 08:18:22 by helabiad          #+#    #+#             */
-/*   Updated: 2026/12/17 08:07:28 by helabiad         ###   ########.fr       */
+/*   Updated: 2026/12/22 10:10:29 by helabiad         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #ifndef STACK_H
 # define STACK_H
 
-# include <stdio.h>
 # include <unistd.h>
 # include <stdlib.h>
 
