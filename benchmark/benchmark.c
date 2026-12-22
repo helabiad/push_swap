@@ -6,7 +6,7 @@
 /*   By: helabiad <helabiad@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/10 18:19:45 by helabiad          #+#    #+#             */
-/*   Updated: 2026/12/22 16:39:55 by helabiad         ###   ########.fr       */
+/*   Updated: 2026/12/22 18:27:31 by helabiad         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -45,5 +45,6 @@ void	print_benchmark(t_stack_info info, t_ops ops, int fd)
 	ft_printf(fd, "[bench] sa:  %d  sb:  %d  ss:  %d", ops.sa, ops.sb, ops.ss);
 	ft_printf(fd, "  pa:  %d  pb:  %d\n", ops.pa, ops.pb);
 	ft_printf(fd, "[bench] ra:  %d  rb:  %d  rr:  %d", ops.ra, ops.rb, ops.rr);
-	ft_printf(fd, "  rra:  %d  rrb:  %d  rrr:  %d\n", ops.rra, ops.rrb, ops.rrr);
+	ft_printf(fd, "  rra:  %d  rrb:  %d  rrr:  %d\n",
+		ops.rra, ops.rrb, ops.rrr);
 }
