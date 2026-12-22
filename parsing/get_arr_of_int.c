@@ -6,7 +6,7 @@
 /*   By: helabiad <helabiad@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/28 14:48:29 by helabiad          #+#    #+#             */
-/*   Updated: 2026/12/10 15:10:10 by helabiad         ###   ########.fr       */
+/*   Updated: 2026/12/22 18:15:50 by helabiad         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -83,8 +83,8 @@ int	*parse_input(int argc, char **argv, t_stack_info *info)
 	int		*arr;
 
 	parse_options(&argc, &argv, info);
-	if (argc == 0)
-		return (NULL);
+	if (*argv == NULL || argc == 0)
+		exit(1);
 	words = split_arguments(argc, argv, &(info->word_count));
 	if (words == NULL)
 		return (NULL);

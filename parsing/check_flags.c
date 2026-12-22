@@ -6,7 +6,7 @@
 /*   By: helabiad <helabiad@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/10 14:21:52 by helabiad          #+#    #+#             */
-/*   Updated: 2026/12/12 08:17:41 by helabiad         ###   ########.fr       */
+/*   Updated: 2026/12/22 18:10:35 by helabiad         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -42,19 +42,20 @@ void	parse_options(int *argc, char ***argv, t_stack_info *info)
 	int	flag_found;
 
 	flag_found = 0;
-	if (*argc > 1 && ft_strncmp(**argv, "--bench", 8) == 0)
+	if (*argc >= 1 && ft_strncmp(**argv, "--bench", 8) == 0)
 	{
 		info->bench = 1;
 		(*argc)--;
 		(*argv)++;
 	}
-	check_flags(*argv, info->strategy_flags, &flag_found);
-	if (*argc > 1 && flag_found == 1)
+	if (**argv != NULL)
+		check_flags(*argv, info->strategy_flags, &flag_found);
+	if (*argc >= 1 && flag_found == 1)
 	{
 		(*argc)--;
 		(*argv)++;
 	}
-	if (*argc > 1 && info->bench == 0 && ft_strncmp(**argv, "--bench", 8) == 0)
+	if (*argc >= 1 && info->bench == 0 && ft_strncmp(**argv, "--bench", 8) == 0)
 	{
 		(*argc)--;
 		(*argv)++;
