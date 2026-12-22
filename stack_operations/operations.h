@@ -6,7 +6,7 @@
 /*   By: helabiad <helabiad@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/08 11:26:03 by helabiad          #+#    #+#             */
-/*   Updated: 2026/12/17 20:09:48 by helabiad         ###   ########.fr       */
+/*   Updated: 2026/12/22 14:29:29 by helabiad         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -21,7 +21,6 @@ int		ft_rotate(t_stack **stack);
 int		ft_rev_rotate(t_stack **stack);
 
 int		totalops(t_ops ops);
-t_ops	init_ops(void);
 
 t_stack	*second_to_last(t_stack *stack_a);
 
