@@ -6,7 +6,7 @@
 /*   By: helabiad <helabiad@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/17 20:47:23 by helabiad          #+#    #+#             */
-/*   Updated: 2026/12/19 07:31:58 by helabiad         ###   ########.fr       */
+/*   Updated: 2026/12/23 14:06:43 by helabiad         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -25,7 +25,7 @@ int	get_max_bit(int max_rank)
 	return (max_bits);
 }
 
-t_ops	complex_sort(t_stack **stack_a, t_stack **stack_b, t_stack_info info)
+t_ops	radix_sort(t_stack **stack_a, t_stack **stack_b, t_stack_info info)
 {
 	t_ops	ops;
 	int		max_rank;
@@ -52,4 +52,15 @@ t_ops	complex_sort(t_stack **stack_a, t_stack **stack_b, t_stack_info info)
 		bit++;
 	}
 	return (ops.total_op = totalops(ops), ops);
+}
+
+t_ops	complex_sort(t_stack **stack_a, t_stack **stack_b, t_stack_info info)
+{
+	t_ops	ops;
+
+	if (info.word_count > 5)
+		ops = radix_sort(stack_a, stack_b, info);
+	else
+		ops = simple_sort(stack_a, stack_b, info);
+	return (ops);
 }
