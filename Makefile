@@ -68,7 +68,7 @@ $(NAME): $(OBJ) $(FT_PRINTF)
 $(FT_PRINTF):
 	$(MAKE) -C $(FT_PRINTF_DIR)
 
-%.o: %.c push_swap.h checker.h
+%.o: %.c push_swap.h checker_src/checker.h
 	$(CC) $(CFLAGS) -c $< -o $@
 
 OBJ_BONUS = $(SRCBONUS:.c=.o)
